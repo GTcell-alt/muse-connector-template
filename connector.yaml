@@ -1,0 +1,22 @@
+# Plantilla de conector abierto — descriptor genérico.
+# Copia esta carpeta a ~/workspace/custom-connectors/custom.<tu-proveedor>/
+# y rellena cada PLACEHOLDER. Borra estos comentarios cuando termines.
+#
+# - id: igual al nombre de la carpeta, el mismo slug en minúsculas que diste
+#   a credentials.request_api_access. Ejemplo: "custom.mi-servicio".
+# - title: el nombre propio del servicio, que también usa la búsqueda.
+# - description: una frase sobre lo que el usuario puede hacer con este
+#   conector. Es lo que el modelo ve en la lista de conectores.
+# - include_in_prompt: true lo muestra en la lista de cada conversación;
+#   false lo deja fuera de la lista, pero muse.connector_search aún lo
+#   encuentra.
+# - require_auth: true lo oculta de la lista mientras su credencial no esté
+#   conectada. Usa false solo para una API pública que no necesita credencial.
+# - aliases: añade una lista como ["Otro Nombre"] cuando los usuarios llaman
+#   al servicio de otra forma, para que la búsqueda lo encuentre también así.
+id: "custom.PLACEHOLDER"
+title: "PLACEHOLDER — Nombre del servicio"
+description: "PLACEHOLDER — Una frase: qué puede hacer el usuario con este servicio."
+include_in_prompt: true
+require_auth: true
+# aliases: ["PLACEHOLDER — Otro nombre del servicio"]
